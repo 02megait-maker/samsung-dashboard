@@ -1,0 +1,8 @@
+# 대시보드 배포에 필요한 파일만 추적
+/*
+!/.gitignore
+!/app.py
+!/requirements.txt
+!/삼성닷컴_테스트.csv
+__pycache__/
+.streamlit/secrets.toml
